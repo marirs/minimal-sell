@@ -114,6 +114,12 @@ The download button persists via a browser cookie until the download limit or ti
 ### Is the download file protected?
 Yes. Files are served through PHP with token validation — there are no direct URLs to the files.
 
+## Screenshots
+
+1. **Settings page** — Configure PayPal mode, Client ID, currency, download limits, button colour, and license text.
+
+![Settings page](assets/screenshot-1.png)
+
 ## Changelog
 
 ### 1.0.0
